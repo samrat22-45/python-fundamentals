@@ -1,0 +1,8 @@
+Add your genuine screenshots here:
+1. python-version.png
+2. hello-world.png
+3. fundamentals-examples.png
+4. mini-project-output.png
+5. github-repository.png
+
+Do not use fabricated or placeholder screenshots as proof.
